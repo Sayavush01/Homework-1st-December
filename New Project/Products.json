@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Name": "Margarita",
+    "Ingredients": "Pomidor sousu, pendir, reyhan",
+    "Price": 8.5
+  },
+  {
+    "Id": 2,
+    "Name": "Pepperoni",
+    "Ingredients": "Pomidor sousu, pendir, kolbasa",
+    "Price": 10.0
+  },
+  {
+    "Id": 3,
+    "Name": "Vegetarian",
+    "Ingredients": "Pomidor sousu, pendir, terevezler",
+    "Price": 9.0
+  }
+]
